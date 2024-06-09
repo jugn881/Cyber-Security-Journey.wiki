@@ -1,2 +1,2 @@
-10/06/24 01 - Learning Splunk
+10/06/24 01 - Learning Splunk <br>
 Today I have started to learn how to use 'Splunk' and what its capabilities are. From what I know to begin with, 'Splunk' is a software tool that is used by Cyber Security Analysts to monitor network traffic.
