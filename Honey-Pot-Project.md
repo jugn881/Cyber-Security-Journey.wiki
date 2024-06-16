@@ -1,0 +1,1 @@
+- This is where I create a honey pot which in cyber security terms is where I invite types of viruses into a sacrificial network to analyse the capabilities that the virus has on a network
