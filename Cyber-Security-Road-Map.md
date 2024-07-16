@@ -21,6 +21,19 @@ Key Points
 
 <h2>- Connection Types and their Functions</h2>
 
+**Wired Connections**
+- Physical transmission of data from one network/device to the other
+- Ethernet is the most used wired connection (High speeds of data transmission between computers, routers and switches
+- Most secure type of connection as there is less vulnerability to interference or unauthorized access.
+
+**Universal Serial Bus (USB)**
+- Primary connection type for peripheral I/O devices
+- Most convenient connection type but also poses security risks when using un-trusted USB devices can trigger the spread of malware in a system which makes it essential to only connect trusted devices.
+
+**Wireless Connections**
+- Wifi being the most common wireless connection type allowing for internet access without a wired connection
+- Provides greater accessibility however poses security risks too. To mitigate this, encryption with (WPA3 or WPA2), strong passwords and up to date firmware on the router can prevent unauthorized access.
+
 
 
 
