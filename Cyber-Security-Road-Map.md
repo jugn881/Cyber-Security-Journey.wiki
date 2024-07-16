@@ -5,11 +5,11 @@ IT Fundamental
 [IT Fundamentals Video](https://www.youtube.com/watch?v=y2kg3MOk1sY)
 - Found a great video that highlights all the fundamentals of Computers and Technology.
 
-**<h1>Computer Hardware</h1>**
+**<h2>Computer Hardware</h2>**
 
 - Understand that a modern computer contains the following components: (Motherboard, CPU (Central Processing unit), PSU (Power Supply Unit), RAM (Random Access Memory), Storage, GPU (Graphics Processing Unit), I/O (Input and output) and what each and every individual component does in a computer system
 
-<h1>Key Points</h1>
+Key Points
 
 - Motherboard: Main centralized circuit board where all of the parts of a computer connect to.
 - **CPU**: Acts as the heart and brain it is responsible for all the processing of instructions and management of data.
