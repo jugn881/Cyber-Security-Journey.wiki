@@ -19,7 +19,7 @@ Key Points
 - **GPU**: Renders images/videos and animations on screen
 - **I/O**: Input allows for the user to interact with the computer system and the Output allows the computer to present data to the user.
 
-<h1>Connection Types and their Functions</h1>
+<h2>Connection Types and their Functions</h2>
 
 
 
