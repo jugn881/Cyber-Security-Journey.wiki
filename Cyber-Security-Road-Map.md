@@ -1,12 +1,13 @@
 <h1>17/07/24</h1>
 <h1>Cyber Security Road Map</h1>
 
-
-- I have found from self studying and watching countless Youtube videos regarding IT and Security as a whole. I need to understand the fundamentals of IT as a whole in order for me to understand how to make IT and technology secure.
-IT Fundamental
 - This wiki page will be dedicated to following this road map provided by this awesome [website](https://roadmap.sh/cyber-security) that I found on TikTok outlining a very comprehensive guide which outlines important topics and methodologies that are within the field of IT and specifically the field of Cyber Security.
 
-- Found a great video that highlights all the [IT Fundamentals](https://www.youtube.com/watch?v=y2kg3MOk1sY)
+- I have found from self studying and watching countless Youtube videos regarding IT and Security as a whole. I need to understand the fundamentals of IT as a whole in order for me to understand how to make IT and technology secure.
+
+**<h2>- IT Fundamentals</h2>**
+
+- This video I found about [IT Fundamentals](https://www.youtube.com/watch?v=y2kg3MOk1sY) has given me a great summary of what is in the field that I will be working in.
 
 **<h2>- Computer Hardware</h2>**
 
