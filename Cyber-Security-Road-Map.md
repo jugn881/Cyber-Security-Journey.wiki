@@ -1,7 +1,7 @@
 <h1>17/07/24</h1>
 <h1>Cyber Security Road Map</h1>
 
-- This wiki page will be dedicated to following this road map provided by this awesome [website](https://roadmap.sh/cyber-security) that I found on TikTok outlining a very comprehensive guide which outlines important topics and methodologies that are within the field of IT and specifically the field of Cyber Security.
+- This wiki page will be dedicated to following this road map provided by this awesome [website](https://roadmap.sh/cyber-security) that I found on TikTok, the last place I would have expected to find this! It outlines a very comprehensive road map which outlines and goes into further depth in topics and methodologies that are important within the field of IT and specifically the field of Cyber Security.
 
 - I have found from self studying and watching countless Youtube videos regarding IT and Security as a whole. I need to understand the fundamentals of IT as a whole in order for me to understand how to make IT and technology secure.
 
@@ -37,6 +37,14 @@
 **Wireless Connections**
 - Wifi being the most common wireless connection type allowing for internet access without a wired connection
 - Provides greater accessibility however poses security risks too. To mitigate this, encryption with (WPA3 or WPA2), strong passwords and up to date firmware on the router can prevent unauthorized access.
+
+**Bluetooth**
+- Another form of wireless connection used for communication between devices at a short range.
+- While communication between devices comes very useful, it also poses a great security risk too as it is susceptible to attacks such as (bluesnarfing and bluejacking)
+- Risk can be mitigated by keeping bluetooth up to date and disable bluetooth when not in use.
+
+**Network Connections**
+- 
 
 
 
