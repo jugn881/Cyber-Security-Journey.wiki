@@ -1,8 +1,8 @@
 **17/07/24**
 
-_**<h1>- I have found from self studying and watching countless Youtube videos regarding IT and Security as a whole. I need to understand the fundamentals of IT as a whole in order for me to understand how to make IT and technology secure.<h1>**_
+_**<h3>- I have found from self studying and watching countless Youtube videos regarding IT and Security as a whole. I need to understand the fundamentals of IT as a whole in order for me to understand how to make IT and technology secure.<h3>**_
 
-**# IT Fundamental**
+**<h1># IT Fundamental<h1>**
 - [IT Fundamentals Video](https://www.youtube.com/watch?v=y2kg3MOk1sY)
 - Found a great video that highlights all the fundamentals of Computers and Technology.
 
