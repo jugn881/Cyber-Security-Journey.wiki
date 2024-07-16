@@ -13,7 +13,7 @@
 
 - Understand that a modern computer contains the following components: (Motherboard, CPU (Central Processing unit), PSU (Power Supply Unit), RAM (Random Access Memory), Storage, GPU (Graphics Processing Unit), I/O (Input and output) and what each and every individual component does in a computer system
 
-Key Points
+**<h3>Key Points</h3>**
 
 - **Motherboard**: Main centralized circuit board where all of the parts of a computer connect to.
 - **CPU**: Acts as the heart and brain it is responsible for all the processing of instructions and management of data.
