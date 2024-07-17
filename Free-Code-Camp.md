@@ -1,3 +1,5 @@
 <h1>18/07/24</h1>
 
-- Will be utilizing the 'Information Security Certification' course where I build a secure website using 'Helmet.JS' to learn the fundamentals of protecting peoples data online.
+- Will be utilizing the 'Core Curriculum Course' where I learn the fundamentals of coding and the IoT (Internet of Things)
+- Building on from my knowledge of front-end development, I have a decent understanding of HTML and going straight through to the projects to hone/refresh my skills that I already have 
+[build-a-survey-form.txt](https://github.com/user-attachments/files/16273598/build-a-survey-form.txt)
