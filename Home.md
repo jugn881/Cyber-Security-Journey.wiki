@@ -4,4 +4,5 @@
 
 Activity Log
 > 17/07/24 Started the 'Cyber Security Expert' road map on roadmap.sh
+
 > 18/07/24 Understanding that I must maintain a balance between theory and practical skills. To achieve this, I will be alternating days of theory and practical skills and see how this goes.
