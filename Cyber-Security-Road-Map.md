@@ -38,6 +38,16 @@
 - Wifi being the most common wireless connection type allowing for internet access without a wired connection
 - Provides greater accessibility however poses security risks too. To mitigate this, encryption with (WPA3 or WPA2), strong passwords and up to date firmware on the router can prevent unauthorized access.
 
+**Near Field Connection (NFC)**
+- Establish connection between two devices to exchange data within a very small range using radio waves (usually 10cm max)
+- Examples of devices which use NFC are devices that handle transactions like Apple Pay and Pay Wave transactions. These devices utilize NFC to complete these transactions.
+- Convenient however the data transfer speed is slow for larger amounts of data. 
+- NFC devices operate primarily within three different modes.
+- Read/Write Mode: Device can read or write data from or to another NFC device. e.g scanning a key tag to open the door to a room (keytag being the writer and the doorlock interface being the reader.
+- NFC also poses security risks as it is prone to eavesdropping, data manipulation and unauthorized access.
+- To avoid this, devices must be at the latest update, switch NFC off whilst not in use and use strong passwords/unique passwords to secure NFC applications.
+
+
 **Bluetooth**
 - Another form of wireless connection used for communication between devices at a short range.
 - While communication between devices comes very useful, it also poses a great security risk too as it is susceptible to attacks such as (bluesnarfing and bluejacking)
@@ -53,8 +63,7 @@
 - Used for file sharing and can pose as a risk if the correct security measures are in place. 
 - Only trusted P2P services should be utilized and avoid sharing sensitive data on such networks.
 
-<h1>17/07/24</h1>
-- Enjoying the learning that I am doing about core IT fundamentals and growing lots of curiosity towards it and feel more motivated to learn/explore more. 
+
 
 
 
