@@ -44,6 +44,8 @@
 - Convenient however the data transfer speed is slow for larger amounts of data. 
 - NFC devices operate primarily within three different modes.
 - Read/Write Mode: Device can read or write data from or to another NFC device. e.g scanning a key tag to open the door to a room (keytag being the writer and the doorlock interface being the reader.
+- Peer-to-Peer Mode: Enables two devices to exchange data directly.
+- Card Emulation: 
 - NFC also poses security risks as it is prone to eavesdropping, data manipulation and unauthorized access.
 - To avoid this, devices must be at the latest update, switch NFC off whilst not in use and use strong passwords/unique passwords to secure NFC applications.
 
