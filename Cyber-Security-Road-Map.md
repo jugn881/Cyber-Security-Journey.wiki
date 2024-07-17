@@ -65,6 +65,8 @@
 - Used for file sharing and can pose as a risk if the correct security measures are in place. 
 - Only trusted P2P services should be utilized and avoid sharing sensitive data on such networks.
 
+**<h1>18/07/24</h1>**
+- I need to maintain a balance between theory and practical work. I must be able to balance both so that I can apply the theory that I have learnt and will help motivate me.
 
 
 
