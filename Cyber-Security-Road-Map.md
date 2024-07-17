@@ -43,8 +43,23 @@
 - While communication between devices comes very useful, it also poses a great security risk too as it is susceptible to attacks such as (bluesnarfing and bluejacking)
 - Risk can be mitigated by keeping bluetooth up to date and disable bluetooth when not in use.
 
-**Network Connections**
-- 
+**- Network Connections**
+- A common type of network connection is a VPN (Virtual Private Network)
+- Encrypts data transfer between devices which protects sensitive data from being intercepted whilst transferred from one device to the other
+- Useful when utilizing Wi-Fi hotspots (Free Wi-Fi) provided
+
+**- Peer to Peer (P2P)**
+- Devices that are directly connected to each other without a central server.
+- Used for file sharing and can pose as a risk if the correct security measures are in place. 
+- Only trusted P2P services should be utilized and avoid sharing sensitive data on such networks.
+
+<h1>17/07/24</h1>
+- Enjoying the learning that I am doing about core IT fundamentals and growing lots of curiosity towards it and feel more motivated to learn/explore more. 
+
+
+
+
+
 
 
 
