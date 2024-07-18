@@ -8,3 +8,6 @@
 - **Project-2** HTML and incorporation of styles.css file
 [build-a-tribute-page.txt](https://github.com/user-attachments/files/16273933/build-a-tribute-page.txt)
 
+- **Project-3** HTML and incorporation of Intermediate styles.css file (applying hierarchy theory 
+[build-a-technical-documentation-page.txt](https://github.com/user-attachments/files/16283340/build-a-technical-documentation-page.txt)
+
