@@ -35,8 +35,13 @@
 - Most convenient connection type but also poses security risks when using un-trusted USB devices can trigger the spread of malware in a system which makes it essential to only connect trusted devices.
 
 **Wireless Connections**
-- Wifi being the most common wireless connection type allowing for internet access without a wired connection
+
+**Wifi (wireless fidelity)**
+- Wifi being the most common wireless connection type allowing for internet access without a wired connection (use of cables)
+- Utilizes RF transmission to communicate to devices such as routers, computers and hand held devices like smart phone 
+
 - Provides greater accessibility however poses security risks too. To mitigate this, encryption with (WPA3 or WPA2), strong passwords and up to date firmware on the router can prevent unauthorized access.
+- 
 
 **Near Field Connection (NFC)**
 - Establish connection between two devices to exchange data within a very small range using radio waves (usually 10cm max)
@@ -51,8 +56,12 @@
 
 
 **Bluetooth**
-- Another form of wireless connection used for communication between devices at a short range.
+- Another form of wireless connection used for communication between devices at a short range (~10m).
+- Operation frequency at 2.4GHz which offers reasonably secure communication between devices
 - While communication between devices comes very useful, it also poses a great security risk too as it is susceptible to attacks such as (bluesnarfing and bluejacking)
+- Low power consumption
+- Convenient
+- Bluetooth can include security encryption and authentication however these are futile if the device is not up to date with the latest Bluetooth security patches and protocols.
 - Risk can be mitigated by keeping bluetooth up to date and disable bluetooth when not in use.
 
 **- Network Connections**
@@ -67,6 +76,12 @@
 
 **<h1>18/07/24</h1>**
 - I need to maintain a balance between theory and practical work. I must be able to balance both so that I can apply the theory that I have learnt and will help motivate me.
+
+**<h1>22/07/24</h1>**
+- Continuing from where I left off with connection types and adding to the information regarding connection types (bluetooth, WiFi, infared)
+
+
+
 
 
 
