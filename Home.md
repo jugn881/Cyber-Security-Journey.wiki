@@ -7,4 +7,6 @@
 
 
 > 18/07/24 Understanding that I must maintain a balance between theory and practical skills. To achieve this, I will be alternating days of theory and practical skills and see how this goes.
+
+> 22/07/24 Coming back to the roadmap and notes. Finishing indepth notes on connection types and their functionality (Bluetooth, WiFi and Infared) and hopefully move onto OS-Independent Troubleshooting next.
 - started on freecodecamp to refresh my skills in coding so that I can build projects that are relevant to cyber security
