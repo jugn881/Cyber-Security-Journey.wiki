@@ -11,3 +11,5 @@
 > 22/07/24 Coming back to the roadmap and notes. Finishing indepth notes on connection types and their functionality (Bluetooth, WiFi and Infared) and hopefully move onto OS-Independent Troubleshooting next.
 
 >26/07/24 Found another great resource https://tryhackme.com/ where I can learn and train to be a Cyber Security specialist
+
+>29/07/24 Continuing where I left off with tryhackme and adding further/completing more modules there
