@@ -45,11 +45,17 @@ Common tasks that the defensive security team are tasked include
 
 <h3>Security Operations Centre (SOC)</h3>
 - SOC: Cyber security team that monitors the network and its systems to detect malicious cyber security events. Main areas can include:
+
 - Vulnerabilities: Whenever a weakness in the system is found. Essential to fix by patching/updating. Wherever not fixable, essential measures should be taken to prevent an attacker from exploiting the weakness. Remediating vulnerabilities is of vital interest to a SOC team but it is not necessarily assigned for this team to remedy it.
+
 - Policy Violation: Security Policy are a set of rules enforced to protect the network system. E.g It might be policy violation for a user to upload sensitive company data to an online storage service.
+
 - Unauthorized Activity: E.g Stolen login credentials: attacker uses them to log into the system. A SOC team needs to detect such an event and block it as soon as possible before further damage can be done.
+
 - Network Intrusions: No matter the level of security, there are always chances for intrusions. Can occur simply from when a user clicks a link or when an attacker exploits a public server. When these intrusions do occur, they need to be detected as soon as possible to prevent further damage.
+
 - Security operations are also tasked cover threat intelligence
+
 Threat Intelligence
 - Threat Intelligence: Gather information to help the company better prepare against potential threats. 
 - Aim is to achieve a threat-informed defense.
@@ -61,6 +67,44 @@ Threat Intelligence
 - Analysis phase is to find more information about the attacker and their motives and with the aim to create a recommended list of actionable steps.
 
 <h3>Digital Forensics and Incident Response (DFIR)</h3>
+- This section will include
+- Digital Forensics
+- Incident Response
+- Malware Analysis
+
+Digital Forensics
+- Digital Forensics: Application of science to investigate crimes and establish facts. With the growth in devices involved within crimes computer forensics was a branch that was formed and later evolved to Digital Forensics 
+- Within Defense Security: digital forensics focus is on analysis of attacks and its perpetrators and other areas such as intellectual property theft, cyber espionage and possession of unauthorized content. Focus areas include
+- File Systems: Analyzing digital forensics image (low-level copy) of a system reveals much information such as installed programs, created files and partially overwritten/deleted files.
+- System Memory: If attacker runs malicious program in memory without saving it to disk, taking a digital forensic image (low-level copy) of the system memory is the best way of analyzing its content and to learn more about the attack.
+- System logs: Every client and server will have different log files on what happens within them. These provide lots of information about the activity which takes place in the system and some traces will be left even if the attacker tries to clear their traces.
+- Network logs: Logs of the network packets that have traversed a network would help answer more questions about whether an attack is occurring and what it entails.
+
+Incident Response 
+- Incidents would include cyber attacks or data breaches and in some cases can be something less critical such as configuration error, an intrusion attempt or a policy violation.
+- E.g of an attack would be overloading a company network by diverting lots of network traffic there rendering the company network useless.
+- Incident response team specifies a methodology that should be followed in such events and the aim is to reduce damage and recover in the shortest time possible. 
+- Four Major Phases for incident response
+- 1. Preparation: Team trained and ready to handle incidents and counter measures
+- 2. Detection and Analysis: Team having necessary resources to detect events and the data to be able to learn about the severity
+- 3. Containment, Eradication and Recovery: Once the incident is detected, it is important that it will not affect other systems, eliminating it and recover the affected systems. E.g if there was a computer virus, we would like to stop(contain) the virus from spreading to other devices, clear (remove) the virus and ensure the system recovers properly
+-4. Post-Incident Activity: After successful recovery, a report is produced and the learned lesson is shared to prevent similar future incidents.
+
+Malware Analysis
+- Software that is malicious (Malware)
+- Can include but not limited to the following:
+- Virus is code that attaches itself to a program, designed to spread from one computer to another and works by altering,overwriting and deleting files once it infects a computer which results from the computer becoming slow to unusable.
+- Trojan Horse presents itself as a desirable function but hides malicious function underneath it. E.g victim might download a videoplayer off a dodgy website and that gives attacker complete control of their systems.
+- Ransomware: Malicious program that encrypts the users files and data and renders it unusable without having the encryption key and the attacker will offer the victim the encryption key if they pay a ransom
+- Aim for malware analysis is to learn it using various means
+- Static analysis works by inspecting the malware without running it. Usually this requires knowledge of assembly language
+- Dynamic analysis works by running the malware in a controlled environment and monitoring the activities. Lets you see how the malware behaves whilst it runs on the device.
+
+Introduction to Cyber Security Complete!
+
+Next Module: Network Fundamentals
+
+
 
 
 
