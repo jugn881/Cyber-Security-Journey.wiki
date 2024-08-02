@@ -13,3 +13,5 @@
 >26/07/24 Found another great resource https://tryhackme.com/ where I can learn and train to be a Cyber Security specialist
 
 >29/07/24 Continuing where I left off with tryhackme and adding further/completing more modules there
+
+>03/08/24 Been a little bit slack but that was because work has been quite busy. Regardless none the less, continuing to try and find the time to study the materials coming from TryHackMe.
