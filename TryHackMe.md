@@ -104,6 +104,62 @@ Introduction to Cyber Security Complete!
 
 Next Module: Network Fundamentals
 
+- **Network:** Objects that are connected
+- **Internet** A giant form of network that is connected by other networks that contain devices
+- To communicate/maintain order devices must be both identifying and identifiable on a network. This is achieved by having both an IP address and a Media Access Control (MAC) Address (similar to serial number)
+
+IP Addresses (Internet Protocol)
+- IP Address: Method of identifying a host on a network for a period of time. This can be associated with other devices without the IP address changing.
+![image](https://github.com/user-attachments/assets/1e9879c4-3207-4847-9980-ecfefd4c010d)
+
+- IP address contains four octets
+- Value of each octets makes the IP address of the device on the network
+- Value is calculated by using 'IP addressing and subnetting"
+- IP addresses can change from device to device but cannot be active simultaneously more than once within the same network.
+- IP addresses follow a standard called 'protocols' which is the backbone of networking and ensures that devices on the network communicate in the same language
+- Public addresses are used to identify devices on the internet.
+- Private addresses are used to identify devices that belong only among other devices.
+
+![image](https://github.com/user-attachments/assets/8d967e53-0495-49a1-a0ff-0c7aa1db24f1)
+
+- Two different devices in this photo show their private IP addresses to communicate with each other and any data that is sent to the internet is displayed as the same public IP address that is provided by ISP (Internet Service Provider)
+
+![image](https://github.com/user-attachments/assets/99340566-78e1-4497-91c2-9ed0ee066ae2)
+
+- As the internet grows exponentially it becomes harder to provide public IP addresses that are not used as we are slowly using up all the possible IP addresses possible for IPv4 that is. IPv4 contains 2^32 possible IP addresses (4.29 billion) 
+- IPv6 has been introduced to help tackle this issue
+- Supports 2^128 (340 trillion +) resolving the limitations of IPv4
+
+![image](https://github.com/user-attachments/assets/64a44913-18bf-45b8-a4b1-feae61bf7071)
+
+MAC Addresses (Media Access Control)
+
+- Devices on a network will contain a physical network interface (microchip on the motherboard) and contains a unique address from the factory it came from called a Media Access Control (MAC) address.
+- MAC Address: 12 character hexadecimal number split into 2's and separated by a colon
+- First 6 characters represent the company that made the network interface and the last 6 is a unique number
+
+![image](https://github.com/user-attachments/assets/2533a5d8-3c9e-4bf3-b38d-4e3ea34171bb)
+
+- MAC addresses can be faked (spoofed) in a process called spoofing. 
+- When this happens it can break poorly implemented security designs that assume that devices talking on a network are trustworthy.
+- e.g Firewall configured to allow communication to and from certain MAC address (Admin) if a device spoofed the MAC address of the Admin, the firewall could see the spoofed device as admin and allow access through to the network.
+
+Ping (ICMP)
+
+- ICMP (Internet Control Message Protocol) : Packets that are used to determine the performance of connection between devices (e.g if the connection is reliable or if it exists)
+- Time taken for packets to travel between devices on a network is measured by ping which is done by sending a ICMP echo packet and then ICMP echo reply from the target device.
+- Can be done between devices on a network such as home network or resources like websites. 
+
+![image](https://github.com/user-attachments/assets/fd1051bb-5a2a-43a3-8eda-cba7c014c568)
+
+
+
+
+
+
+
+
+
 
 
 
