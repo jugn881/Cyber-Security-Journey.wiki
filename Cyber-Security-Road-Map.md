@@ -5,11 +5,11 @@
 
 - I have found from self studying and watching countless Youtube videos regarding IT and Security as a whole. I need to understand the fundamentals of IT as a whole in order for me to understand how to make IT and technology secure.
 
-**<h2>- IT Fundamentals</h2>**
+**<h2>IT Fundamentals</h2>**
 
 - This video I found about [IT Fundamentals](https://www.youtube.com/watch?v=y2kg3MOk1sY) has given me a great summary of what is in the field that I will be working in.
 
-**<h2>- Computer Hardware</h2>**
+**<h2>Computer Hardware</h2>**
 
 - Understand that a modern computer contains the following components: (Motherboard, CPU (Central Processing unit), PSU (Power Supply Unit), RAM (Random Access Memory), Storage, GPU (Graphics Processing Unit), I/O (Input and output) and what each and every individual component does in a computer system
 
@@ -23,7 +23,7 @@
 - **GPU**: Renders images/videos and animations on screen
 - **I/O**: Input allows for the user to interact with the computer system and the Output allows the computer to present data to the user.
 
-<h2>- Connection Types and their Functions</h2>
+**<h2>Connection Types and their Functions</h2>**
 
 **Wired Connections**
 - Physical transmission of data from one network/device to the other
@@ -64,12 +64,12 @@
 - Bluetooth can include security encryption and authentication however these are futile if the device is not up to date with the latest Bluetooth security patches and protocols.
 - Risk can be mitigated by keeping bluetooth up to date and disable bluetooth when not in use.
 
-**- Network Connections**
+**Network Connections**
 - A common type of network connection is a VPN (Virtual Private Network)
 - Encrypts data transfer between devices which protects sensitive data from being intercepted whilst transferred from one device to the other
 - Useful when utilizing Wi-Fi hotspots (Free Wi-Fi) provided
 
-**- Peer to Peer (P2P)**
+**Peer to Peer (P2P)**
 - Devices that are directly connected to each other without a central server.
 - Used for file sharing and can pose as a risk if the correct security measures are in place. 
 - Only trusted P2P services should be utilized and avoid sharing sensitive data on such networks.
@@ -86,32 +86,32 @@
 - This creates an infrastructure that consists of devices that can exchange data, resources and software.
 - Fundamental part of cyber security.
 
-Networking Devices
+**Networking Devices**
 - **Hubs**: Devices which connect other devices together transmitting data packets to all devices on the network
 - **Switches**: Similar to hubs however it transmits data packets to specific devices instead of broadcasting to all devices in the network.
 - **Routers**: Device which directs data packets between networks and finds the best path for data packets to reach their destination (quickest and most reliable)
 - **Firewalls**: Device/Software that monitor/filter incoming and outgoing network traffic and allowing only authorized data to pass through
 
-Network Types:
+**Network Types:**
 - Network types are based on the distance that is required to transfer the data and also the number of devices they connect to the network.
 - PAN (Personal Area Network): Connect devices within an individual workspace (range of 10m)
 - LAN (Local Area Network): Covers small geographical area such as a home/office connecting multiple computers and devices.
 - WAN (Wide Area Network): Coverage of a large geographical area interconnecting LAN's often using leased telecom lines or wireless links
 - VPN (Virtual Private Network): Secure network established over the public internet which encrypts data transferred and restricting access to only those that have authorizations.
 
-Network Protocols:
+**Network Protocols:**
 - Protocols: Rules which govern the connection between devices within a network. Rules include:
 - TCP (Transmission Control Protocol): Ensures reliability of transmission of data and establishes connection between devices.
 - IP (Internet Protocol): Facilitates transmission of data packets and assigning unique IP addresses to identify devices in the network/location
 - User Datagram Protocol (UDP): Lightweight, fast however less reliable protocol compared to TCP often used for streaming and gaming applications
 
-IP Addresses (Internet Protocols)
+**IP Addresses (Internet Protocols)**
 - IP Address: Identifier assigned to every device on the network to identify device + location. Two types of IP addresses:
 - IPv4: 32-bit addressing system (4.3+ available addresses)
 - IPv6: 128-bit addressing system much larger (2^128 available addresses)
 - Can be either dynamic or static depending on whether they change over time or remain constant for a device.
 
-OSI Model (Open Systems Interconnection (OSI)
+**OSI Model (Open Systems Interconnection (OSI)**
 - Concept model used to understand and describe how different network protocols interact between each other.
 - Divides network functions into seven distinct layers. 
 
@@ -119,7 +119,7 @@ OSI Model (Open Systems Interconnection (OSI)
 
 - Mastering a computer network will greatly develop the understanding of implementing effective cyber security measures and counter measures. 
 
-<h2>Network Knowledge</h2>
+**<h2>Network Knowledge</h2>**
 - Strong knowledge of IT/Computer Network is vital and the mechanisms that we use to transfer data with and how it is communicated and secured accross the digital network.
 - Topics Include:
 - Network Architecture: Network models like the OSI model, TCP/IP model which define how data is structured, transmitted and received in a network.
@@ -130,7 +130,31 @@ OSI Model (Open Systems Interconnection (OSI)
 - Network security: Explore techniques and tools used to defend a network including firewalls, IDS (intrusion detection system), intrusion prevention system (IPS), and VPN (virtual private network. Learn protocols like SSL/TLS, encryption algorithms and secure access control mechanisms
 - Network Troubleshooting: Understand common network issues and how to resolve them. Utilizing network troubleshooting tools and methods like ping, traceroute and wireshark.
 
-<h2>Basics of Subnetting</h2>
+**<h2>Basics of Subnetting</h2>**
+- Subnetting: Process of dividing an IP network into smaller sub-networks (subnets) which allows for better allocation of IP addresses and helps with organization, control and security for a network. 
+
+**IP Addresses and Subnet Masks**
+- IP address contains two parts: network address and a host address.
+- Network address: which network the device belongs to
+- Host address: which specific device in the network it is.
+
+**Benefits of Subnetting**
+- Better network performance: Simple to work with smaller clusters of networks rather than one large network which reduces congestion and improves overall performance.
+- Enhanced Security: Isolating different parts of a network enables the control of network access and limits spread of potential threats.
+- Easier Admin: smaller networks are easier to maintain than a larger one. 
+
+**Subnetting process**
+- Choice of Subnet Mask: choice of subnet mask depending on the number of subnets required to host. The more subnets, the more bits from the local host that need to be borrowed from the host's IP address.
+- Divide the network into subnets: calculate subnet addresses by incrementing network portion of IP address to the value of the borrowed bits.
+- Determine host range: Calculate valid host addresses within each subnet by identifying the first and last usable IP and the first and last addresses should be the network address. Last address should be used for transmitting.
+- Assigning IP address: Allocate IP address to device within the subnet and configure the devices with the correct subnet masks.
+
+![image](https://github.com/user-attachments/assets/237fe447-d2d0-4dea-9fa9-c7aae0976cee)
+
+**Public vs Private Addresses**
+
+
+
 
 
 
