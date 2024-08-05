@@ -15,3 +15,5 @@
 >29/07/24 Continuing where I left off with tryhackme and adding further/completing more modules there
 
 >03/08/24 Been a little bit slack but that was because work has been quite busy. Regardless none the less, continuing to try and find the time to study the materials coming from TryHackMe.
+
+>06/08/24 Not able to sleep, going to turn the resetless energy into something constructive and worth while
