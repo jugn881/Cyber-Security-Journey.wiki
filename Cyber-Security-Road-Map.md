@@ -119,7 +119,7 @@ OSI Model (Open Systems Interconnection (OSI)
 
 - Mastering a computer network will greatly develop the understanding of implementing effective cyber security measures and counter measures. 
 
-Network Knowledge
+<h2>Network Knowledge</h2>
 - Strong knowledge of IT/Computer Network is vital and the mechanisms that we use to transfer data with and how it is communicated and secured accross the digital network.
 - Topics Include:
 - Network Architecture: Network models like the OSI model, TCP/IP model which define how data is structured, transmitted and received in a network.
@@ -130,7 +130,7 @@ Network Knowledge
 - Network security: Explore techniques and tools used to defend a network including firewalls, IDS (intrusion detection system), intrusion prevention system (IPS), and VPN (virtual private network. Learn protocols like SSL/TLS, encryption algorithms and secure access control mechanisms
 - Network Troubleshooting: Understand common network issues and how to resolve them. Utilizing network troubleshooting tools and methods like ping, traceroute and wireshark.
 
-Basics of Subnetting
+<h2>Basics of Subnetting</h2>
 
 
 
