@@ -3,6 +3,8 @@
 - Committing to go through 10-12 weeks to study and achieve the CompTIA Security+ certification as this will give me an opportunity to pursue the field of Cyber Security with out having doors shut on me with certification requirements 
 - Below is a study plan that has been made by ChatGPT that I will choose to follow
 
+**Study Plan**
+
 ### 1. **Previous Experience**:
    - **Beginner**: If you are new to cybersecurity or IT in general, it may take closer to **12 weeks** or more, as you'll need to cover the basics of networking, IT concepts, and security.
 
