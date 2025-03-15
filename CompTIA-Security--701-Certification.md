@@ -23,3 +23,8 @@
 - **Week 5-8**: Dive deeper into identity and access management, cryptography, and risk management.
 - **Week 9-12**: Practice with mock exams and review weak areas. Ensure you're familiar with exam question types and timing.
 
+**Exam Weighting**
+
+![1](https://github.com/user-attachments/assets/4cf638d0-36bf-40ae-8216-f9b53c47848c)
+
+
