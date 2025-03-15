@@ -2,9 +2,8 @@
 
 - Here I will be documenting and showcasing my work/efforts towards my goal of becoming a Cyber Security Specialist!
 
-**Activity Log**
+**Activity Log 2024**
 > 17/07/24 Started the 'Cyber Security Expert' road map on roadmap.sh
-
 
 > 18/07/24 Understanding that I must maintain a balance between theory and practical skills. To achieve this, I will be alternating days of theory and practical skills and see how this goes.
 
@@ -17,3 +16,7 @@
 >03/08/24 Been a little bit slack but that was because work has been quite busy. Regardless none the less, continuing to try and find the time to study the materials coming from TryHackMe.
 
 >06/08/24 Not able to sleep, going to turn the resetless energy into something constructive and worth while
+
+**Activity Log 2025**
+
+>15/03/25 Finished one year at Datacom, now with the foundation and confidence in my role as a Service Desk Analyst and being promoted through to Business Hours team. I can commit a large amount of time to focus on career progression. My goal for 2025 is to obtain the CompTIA Security + certification within the first quater of 2025.
