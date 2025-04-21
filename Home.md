@@ -22,3 +22,4 @@
 >15/03/25 Finished one year at Datacom, now with the foundation and confidence in my role as a Service Desk Analyst and being promoted through to Business Hours team. I can commit a large amount of time to focus on career progression. My goal for 2025 is to obtain the CompTIA Security + certification within the first quater of 2025.
 
 >21/04/25 Committing to working on becoming certified with aiming to complete compTIA Sec + in June/July and also getting hands on experience by doing a Cyber Security Project: 'Home Security' where I will be applying Cyber Security methodologies taken from compTIA Sec+ and apply them to the project.
+Completing Section 1.2 Summarize Fundamental Security Concepts of compTIA Sec + and moving onto 1.3. Slacked off and went idle on this due to the new workflow/work conditions transitioning from After Hours Analyst to a Business Hours Analyst.
