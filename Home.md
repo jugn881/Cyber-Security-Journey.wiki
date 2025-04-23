@@ -23,5 +23,3 @@
 
 >21/04/25 Committing to working on becoming certified with aiming to complete compTIA Sec + in June/July and also getting hands on experience by doing a Cyber Security Project: 'Home Security' where I will be applying Cyber Security methodologies taken from compTIA Sec+ and apply them to the project.
 Completing Section 1.2 Summarize Fundamental Security Concepts of compTIA Sec + and moving onto 1.3. Slacked off and went idle on this due to the new workflow/work conditions transitioning from After Hours Analyst to a Business Hours Analyst.
-
->23/04/25 Continuing with TryHackMe for hands on experience with L1 SOC Analyst
